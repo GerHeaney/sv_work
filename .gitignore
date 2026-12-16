@@ -1,0 +1,5 @@
+work/
+transcript
+vsim_stacktrace.vstf
+*.log
+*.csv
